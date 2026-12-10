@@ -309,7 +309,7 @@ export default function Home() {
         gap: '10px'
       }}>
         <div>
-          Dibuat oleh: <strong style={{ color: '#d1d5db' }}>Habibi Ramadhan</strong> | Tugas Cloud Computing PaaS Vercel
+        Dibuat oleh: <strong style={{ color: '#d1d5db' }}>Habibi Ramadhan (241011700429)</strong> | Tugas Cloud Computing PaaS Vercel
         </div>
         <div style={{ background: '#111827', padding: '6px 12px', borderRadius: '6px', border: '1px solid #1f2937' }}>
           Database: <span style={{ color: '#10b981', fontWeight: 'bold' }}>Postgres Connected</span>
